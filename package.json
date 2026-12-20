@@ -10,8 +10,7 @@
     "test:watch": "vitest",
     "test:coverage": "vitest run --coverage",
     "test:stress": "vitest run tests/performance --testTimeout=600000",
-    "test:ci": "vitest run --coverage --reporter=default",
-    "preinstall": "node dist/setup.js"
+    "test:ci": "vitest run --coverage --reporter=default"
   },
   "keywords": [
     "pos",
